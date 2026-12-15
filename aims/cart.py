@@ -25,3 +25,16 @@ class Cart:
 
     def total_cost(self):
         return sum(item.cost for item in self.items)
+
+    def print_cart(self): 
+        if not self.items: 
+            print("Empty cart")
+            return
+        for dvd in self.items: 
+            print(
+            f"Title: {dvd.title}, "
+            f"Category: {dvd.category}, "
+            f"Director: {dvd.director}, "
+            f"Length: {dvd.length}, "
+            f"Cost: {dvd.cost}"
+        )
