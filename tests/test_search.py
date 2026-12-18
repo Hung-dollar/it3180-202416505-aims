@@ -27,6 +27,12 @@ class SearchTests(unittest.TestCase):
             ["Star Wars"],
         )
 
+    def test_search_by_title_is_case_insensitive(self):
+        self.assertEqual(
+            [dvd.title for dvd in search_by_title(self.items, "lion")],
+            ["The Lion King"],
+        )
+
 
 if __name__ == "__main__":
     unittest.main()
