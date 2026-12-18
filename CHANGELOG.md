@@ -3,6 +3,7 @@
 All notable changes to this project are documented here.
 
 ## [Unreleased]
+- Add DVD search by category.
 
 ## [1.0.0] - 2026-12-17
 
