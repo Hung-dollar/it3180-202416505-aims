@@ -4,6 +4,11 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-18
+
+### Fixed
+- Make `search_by_title()` case-insensitive (#20).
+
 ## [1.0.0] - 2026-12-17
 
 ### Added
